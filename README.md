@@ -2,7 +2,7 @@
 ## …or create a new repository on the command line
 ### echo "# gitCmd" >> README.md
 ### git init
-### git add README.md
+### git add .
 ### git commit -m "first commit"
 ### git branch -M main
 ### git remote add origin https://github.com/JacksonLee100/gitCmd.git
